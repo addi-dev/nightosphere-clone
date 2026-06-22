@@ -1,4 +1,235 @@
 @import 'tailwindcss';
+@import '@fortawesome/fontawesome-free/css/all.min.css';
+@font-face {
+  font-family: 'Fred Fredburger Ara Head Black';
+  src: url('../fonts/fredFredburgerAraHeadBlack.') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fred Fredburger Ara Regular';
+  src: url('../fonts/fredFredburgerAraRegular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lubalin Graph ITC Turner Ara';
+  src: url('../fonts/lubalinGraphItcTurnerAra.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Open Sans Light';
+  src: url('../fonts/openSansLight.') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../fonts/openSans.') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../fonts/openSansBold.') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dosis';
+  src: url('../fonts/dosisBold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dosis';
+  src: url('../fonts/dosisLight.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Amman';
+  src: url('../fonts/ammanv3SansBold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fred Fredburger Ara Head Black';
+  src: url('../fonts/fredFredburgerAraHeadBlack.') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fred Fredburger Ara Regular';
+  src: url('../fonts/fredFredburgerAraRegular.') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fred Fredburger Ara Head Black';
+  src: url('../fonts/fredFredburgerAraHeadBlack.') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fred Fredburger Ara Regular';
+  src: url('../fonts/fredFredburgerAraRegular.') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+
+}
+
+@font-face {
+  font-family: 'Lubalin Graph ITC Turner Ara';
+  src: url('../fonts/lubalinGraphItcTurnerAra.') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Pro Solid';
+  src: url('../fonts/fontAwesome5ProSolidSolid.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Pro Solid';
+  src: url('../fonts/fontAwesome5ProSolidSolid.woff') format('woff');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Pro Regular';
+  src: url('../fonts/fontAwesome5ProRegular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Pro Regular';
+  src: url('../fonts/fontAwesome5ProRegular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Pro Light';
+  src: url('../fonts/fontAwesome5ProLightLight.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Pro Light';
+  src: url('../fonts/fontAwesome5ProLightLight.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Duotone Solid';
+  src: url('../fonts/fontAwesome5DuotoneSolidSolid.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Duotone Solid';
+  src: url('../fonts/fontAwesome5DuotoneSolidSolid.woff') format('woff');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Brands Regular';
+  src: url('../fonts/fontAwesome5BrandsRegular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Brands Regular';
+  src: url('../fonts/fontAwesome5BrandsRegular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Material Icons';
+  src: url('../fonts/materialIcons.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Material Icons';
+  src: url('../fonts/materialIcons.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fred Fredburger Ara Regular';
+  src: url('../fonts/fredFredburgerAraRegular.') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lubalin Graph ITC Turner Ara';
+  src: url('../fonts/lubalinGraphItcTurnerAra.') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: NightoBOLD;
+  src: url('../fonts/LubalinGraphITCTurner-BoldArabic.ttf') format('truetype');
+  font-weight: 700;
+}
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
@@ -9,3 +240,91 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+:root {
+        --color-header-middle-bg: #21282e;
+        --color-header-middle-bg-grad: #21282e;
+        --color-header-middle-text: #ebebeb;
+        --color-header-middle-text-hover: #f00044;
+        --color-header-transparent-bg: transparent;
+        --color-header-transparent-bg-grad: transparent;
+        --color-header-transparent-text: #dadfe6;
+        --color-header-transparent-text-hover: #d10062;
+        --color-chrome-toolbar: #2b2c36;
+        --color-chrome-toolbar-grad: #2b2c36;
+        --color-header-top-bg: #1c2126;
+        --color-header-top-bg-grad: #1c2126;
+        --color-header-top-text: #b0b6be;
+        --color-header-top-text-hover: #f00044;
+        --color-header-top-transparent-bg: rgba(0, 0, 0, 0.2);
+        --color-header-top-transparent-bg-grad: rgba(0, 0, 0, 0.2);
+        --color-header-top-transparent-text: rgba(255, 255, 255, 0.66);
+        --color-header-top-transparent-text-hover: #fff;
+        --color-content-bg: #21282e;
+        --color-content-bg-grad: #21282e;
+        --color-content-bg-alt: #1c2126;
+        --color-content-bg-alt-grad: #1c2126;
+        --color-content-border: #303940;
+        --color-content-heading: #e3e3e3;
+        --color-content-heading-grad: #e3e3e3;
+        --color-content-text: #fcfcfc;
+        --color-content-link: #f70046;
+        --color-content-link-hover: #f0007c;
+        --color-content-primary: #f00068;
+        --color-content-primary-grad: linear-gradient(90deg, #f00068, #9e0028);
+        --color-content-secondary: rgba(128, 8, 36, 0.83);
+        --color-content-secondary-grad: rgba(128, 8, 36, 0.83);
+        --color-content-faded: #757b83;
+        --color-content-overlay: rgba(0, 0, 0, 0.75);
+        --color-content-overlay-grad: rgba(0, 0, 0, 0.75);
+        --color-alt-content-bg: #1c2126;
+        --color-alt-content-bg-grad: #1c2126;
+        --color-alt-content-bg-alt: #21282e;
+        --color-alt-content-bg-alt-grad: #21282e;
+        --color-alt-content-border: #303940;
+        --color-alt-content-heading: #ebebeb;
+        --color-alt-content-heading-grad: #ebebeb;
+        --color-alt-content-text: #ebebeb;
+        --color-alt-content-link: #d10062;
+        --color-alt-content-link-hover: #f00044;
+        --color-alt-content-primary: #d10062;
+        --color-alt-content-primary-grad: #d10062;
+        --color-alt-content-secondary: #f00044;
+        --color-alt-content-secondary-grad: #f00044;
+        --color-alt-content-faded: #757b83;
+        --color-alt-content-overlay: #e95095;
+        --color-alt-content-overlay-grad: linear-gradient(135deg,#e95095,rgba(233, 80, 149, 0.75));
+        --color-footer-bg: #21282e;
+        --color-footer-bg-grad: #21282e;
+        --color-footer-bg-alt: #1c2126;
+        --color-footer-bg-alt-grad: #1c2126;
+        --color-footer-border: #21282e;
+        --color-footer-text: #939aa2;
+        --color-footer-link: #757b83;
+        --color-footer-link-hover: #f00044;
+        --color-subfooter-bg: #1c2126;
+        --color-subfooter-bg-grad: #1c2126;
+        --color-subfooter-bg-alt: #21282e;
+        --color-subfooter-bg-alt-grad: #21282e;
+        --color-subfooter-border: #21282e;
+        --color-subfooter-heading: #ffffff;
+        --color-subfooter-heading-grad: #ffffff;
+        --color-subfooter-text: #939aa2;
+        --color-subfooter-link: #ccd0d4;
+        --color-subfooter-link-hover: #f00044;
+        --color-content-primary-faded: rgba(240, 0, 104, 0.15);
+        --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        --box-shadow-up: 0 -5px 15px rgba(0, 0, 0, 0.15);
+        --site-content-width: 1300px;
+        --inputs-font-size: 1rem;
+        --inputs-height: 2.8rem;
+        --inputs-padding: 0.8rem;
+        --inputs-border-width: 0px;
+        --inputs-text-color: var(--color-content-text);
+        --font-body: "Open Sans", sans-serif;
+        --font-h1: "Open Sans", sans-serif;
+        --font-h2: "Open Sans", sans-serif;
+        --font-h3: "Open Sans", sans-serif;
+        --font-h4: "Open Sans", sans-serif;
+        --font-h5: "Open Sans", sans-serif;
+        --font-h6: "Open Sans", sans-serif;
+      }

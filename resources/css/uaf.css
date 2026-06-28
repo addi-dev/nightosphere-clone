@@ -1,0 +1,50 @@
+				@font-face {
+					font-family: 'nightosphere-bold';
+					src: url('/web/20220820052315im_/https://nightosphere.net/wp-content/uploads/useanyfont/160501120936Nightosphere-Bold.woff') format('woff');
+					  font-display: auto;
+				}
+
+				.nightosphere-bold{font-family: 'nightosphere-bold' !important;}
+
+						@font-face {
+					font-family: 'nightosphere';
+					src: url('/web/20220820052315im_/https://nightosphere.net/wp-content/uploads/useanyfont/160501121303Nightosphere.woff') format('woff');
+					  font-display: auto;
+				}
+
+				.nightosphere{font-family: 'nightosphere' !important;}
+
+						@font-face {
+					font-family: 'check';
+					src: url('/web/20220820052315im_/https://nightosphere.net/wp-content/uploads/useanyfont/160501121534CHECK.woff') format('woff');
+					  font-display: auto;
+				}
+
+				.check{font-family: 'check' !important;}
+
+						h1{
+					font-family: 'nightosphere-bold' !important;
+				}
+						body{
+					font-family: 'nightosphere' !important;
+				}
+						h3, h4, h5, h6, p, blockquote, li, a{
+					font-family: 'nightosphere' !important;
+				}
+		
+/*
+     FILE ARCHIVED ON 05:23:15 Aug 20, 2022 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 18:49:05 Jun 28, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.475
+  load_resource: 134.402
+  PetaboxLoader3.resolve: 92.865
+  PetaboxLoader3.datanode: 34.339 (2)
+  loaddict: 29.035
+*/
